@@ -3,11 +3,11 @@ import { getAuth } from "firebase/auth";
 
 const firebaseConfig = {
   apiKey: import.meta.env.VITE_FIREBASE_API_KEY,
-  authDomain: "learnify-2262d.firebaseapp.com",
-  projectId: "learnify-2262d",
-  storageBucket: "learnify-2262d.firebasestorage.app",
-  messagingSenderId: "245334377555",
-  appId: "1:245334377555:web:9dd3209c88e3b9eba272a6",
+  authDomain: "learnify-66755.firebaseapp.com",
+  projectId: "learnify-66755",
+  storageBucket: "learnify-66755.firebasestorage.app",
+  messagingSenderId: "832592114803",
+  appId: "1:832592114803:web:f9724ddf5a9fe73e93a606",
 };
 
 const app = initializeApp(firebaseConfig);

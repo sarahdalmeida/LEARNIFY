@@ -10,6 +10,10 @@ Students often spend significant time creating notes, flashcards, and practice q
 
 Learnify uses AI to transform study materials into concise summaries, interactive flashcards, and personalized quizzes, helping students learn faster, revise effectively, and improve knowledge retention.
 
+## 🎥 Demo
+
+![Learnify Demo](./LEARNIFY.gif)
+
 ## Features
 
 * AI-generated summaries
